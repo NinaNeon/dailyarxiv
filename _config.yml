@@ -1,0 +1,8 @@
+title: Daily arXiv
+description: 每日論文整理
+theme: minima
+timezone: Asia/Taipei
+future: true
+
+plugins:
+  - jekyll-feed
